@@ -1,7 +1,5 @@
 <div align="center">
 
-# JAMES JIMBA
-
 **SOFTWARE DEVELOPMENT · CYBERSECURITY · INFRASTRUCTURE**
 
 Full-stack applications • Backend systems • Ethical hacking • DevOps
